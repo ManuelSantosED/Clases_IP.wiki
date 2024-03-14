@@ -1,0 +1,1 @@
+Abre intellij DEA y selecciona la carpeta main o tambien se pude navegar por el directorio hasta llegar a ../src/main.kt
